@@ -1,0 +1,57 @@
+{
+  "everyoneMention": true,
+  "hostedBy": true,
+  "suggestionsChannel": "suggestions",
+  "server": "815757734590545920",
+  "welcomeChannel": "arrivals",
+  "welcome": {
+    "color": "#ff0000",
+    "title": "",
+    "message": ":wave: Welcome to the MineRIP / Hyzeria Discord, <user>!",
+    "footer": ""
+  },
+  "giveaway": {
+    "color": "#FFD700",
+    "reaction": "🎉",
+    "maxWinners": 20,
+    "allowedRoles": ["Ownership", "Management"],
+
+    "exemptPermissions": [],
+
+    "fail": {
+      "color": "RED",
+      "title": "❌ Error",
+      "noTime": "You took too long to answer",
+      "invalidWinners": "Maximum possible winners you can set is 20",
+
+      "start": {
+        "noArgs": "Please execute **;gstart <time> <winners>w <prize>**"
+      },
+      "reroll": {
+        "noArgs": "Please execute **;greroll <messageID>**"
+      }
+    },
+    "success": {
+      "color": "GREEN",
+      "title": "Success!",
+      "reroll": "Giveaway rerolled!",
+      "end": "Giveaway ended!"
+    }
+
+  },
+  "suggestion": {
+    "fail": {
+      "color": "RED",
+      "title": "❌ Error",
+      "noArgs": "Please execute **-suggest <suggestion>**",
+      "noChannel": "I couldn't find the suggestions channel, please contact an admin to fix this!"
+    },
+    "success": {
+      "color": "GREEN",
+      "title": "New Suggestion:",
+      "footer": "Suggested by: <userTag>",
+      "message": "Thanks for your suggestion!"
+    }
+  }
+}
+

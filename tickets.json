@@ -1,0 +1,50 @@
+{
+  "token": "NjQzMjcxNzQzNTkwMzY3MjMy.XcjDfw.RU-KGtULBe3tLs3A1fxE08XcLSY",
+  "prefix": ";",
+
+  "ticketChannelId": "839334214229950495",
+
+  "messages": {
+    "createMessage": {
+      "title": "Need help?",
+      "message": "Send your question here and a support ticket will be opened for you.\n\nOur support team will be there to help you shortly.",
+      "footer": "MineRIP • Support System",
+      "color": "#ff0000"
+    },
+
+    "welcomeMessage": {
+      "title": "MineRIP Tickets",
+      "message": "Hey <user>, Thanks for submitting a support ticket. Our staff will get back with you shortly.\n\n**Question**:\n<question>",
+      "footer": "MineRIP • Support System",
+      "color": "#ff0000"
+    },
+
+    "ticketCreated": {
+      "message": "Your ticket has been created in <ticket>",
+      "footer": "MineRIP • Support System",
+      "color": "#ff0000"
+    },
+
+    "closeMessage": {
+      "title": "⏰ Confirmation",
+      "message": "Click on the ✅ to close the ticket.",
+      "footer": "MineRIP • Ticket System",
+      "color": "#ff0000",
+
+      "dm": {
+        "color": "#ff0000",
+        "title": "MineRIP Tickets",
+        "message": "Thank you for contacting MineRIP Support. You can review your ticket transcript here."
+      }
+    }
+  },
+
+  "categories": {
+    "pendingId": "839335862243950602",
+    "respondedId": "839335862243950602"
+  },
+
+  "logChannelId": "839327138691416126",
+
+  "staffRoles": ["839293062793789471"]
+}
