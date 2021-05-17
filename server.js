@@ -73,22 +73,6 @@ let then = db.connect().then(() => {
     console.log("hello uwu this is a bot")
 
 
-
-        client.on("guildMemberAdd", async member => {
-            let channel = member.guild.channels.cache.find(ch => ch.name === welcomeChannel);
-            if(!channel) return;
-
-            let embed = new Discord.MessageEmbed()
-                .setColor(welcome.color)
-                .setTitle(welcome.title.replace(/<username>/g, member.user.username))
-                .setDescription(welcome.message.replace(/<memberCount>/g, member.guild.memberCount).replace(/<username>/g, member.user.username)
-                    .replace(/<user>/g, member.user.toString()))
-                .setFooter(welcome.footer.replace(/<memberCount>/g, member.guild.memberCount))
-                .setThumbnail(member.user.displayAvatarURL({ format: "png", dynamic: true }))
-                .setTimestamp()
-            channel.send(welcome.message.replace(/<memberCount>/g, member.guild.memberCount).replace(/<username>/g, member.user.username)
-                .replace(/<user>/g, member.user.toString()));
-        });
 //new code starts here
 client.on("message", async msg => {
     if (msg.author.bot || !msg.content.startsWith(prefix)) return;
